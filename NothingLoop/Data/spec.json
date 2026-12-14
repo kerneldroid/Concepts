@@ -1,0 +1,170 @@
+{
+  "project": "CMF Phone Loop",
+  "revision": "Editions 2",
+  "date": "2026-12-14",
+  "status": "Independent concept, incomplete engineering",
+  "lead_finish": "Signal",
+  "geometry_mm": {
+    "body_hwd": [
+      155.6,
+      72,
+      8.4
+    ],
+    "corner_radius": 12,
+    "active_hw": [
+      152,
+      68.4
+    ],
+    "screen_radius": 10.2,
+    "straight_border": 1.8,
+    "rear_datum_z": 4.2,
+    "rear_camera_centres_xy": [
+      [
+        -20.6,
+        61.25
+      ],
+      [
+        -1.6,
+        61.25
+      ]
+    ],
+    "flash_xy": [
+      14.73,
+      61.25
+    ],
+    "front_camera_xy": [
+      0,
+      71.6
+    ],
+    "camera_guard_rise": 2.202
+  },
+  "loop": {
+    "function": "Elastic finger grip for one-handed use",
+    "retention": "Proposed service cap with quarter turn. Internal latch unresolved.",
+    "anchor_centres_xy_mm": [
+      [
+        21.9,
+        -63.7
+      ],
+      [
+        21.9,
+        -6.2
+      ]
+    ],
+    "pitch_mm": 57.5,
+    "web_width_mm": 14.36,
+    "web_thickness_mm": 0.78,
+    "outer_metal_diameter_mm": 12.44,
+    "poses": [
+      {
+        "frame": 1,
+        "underside_peak_gap_mm": 1.6,
+        "outer_web_peak_mm": 2.38,
+        "path_mm": 57.76
+      },
+      {
+        "frame": 41,
+        "underside_peak_gap_mm": 17.09,
+        "outer_web_peak_mm": 17.87,
+        "path_mm": 69.15
+      }
+    ],
+    "proof_load_N": null,
+    "cycle_life": null
+  },
+  "targets": {
+    "soc": "MediaTek Dimensity 7500",
+    "ram": "8 GB LPDDR5",
+    "storage": "128 GB UFS 3.1",
+    "display": {
+      "type": "OLED",
+      "diagonal_in": 6.56,
+      "pixels_wh": [
+        1080,
+        2400
+      ],
+      "refresh_hz": 120
+    },
+    "main": {
+      "sensor": "OV64C",
+      "mp": 64,
+      "equivalent_mm": 24,
+      "f_number": 1.8,
+      "ois": "proposed"
+    },
+    "ultrawide": {
+      "sensor": "OV13B",
+      "mp": 13
+    },
+    "front": {
+      "sensor": "OV13B",
+      "mp": 13,
+      "focus": "fixed"
+    },
+    "zoom_2x": "crop",
+    "battery_mah": 5500,
+    "battery_chemistry": "Si-C target",
+    "wired_charging_w": 45,
+    "features": [
+      "NFC",
+      "stereo",
+      "USB-C",
+      "nano-SIM"
+    ],
+    "ip_rating": null,
+    "mass_g": null
+  },
+  "scenario_uk": {
+    "shelf_gbp": 299,
+    "vat_fraction": 0.2,
+    "channel_fraction": 0.1,
+    "gross_margin_fraction": 0.2,
+    "cost_ceiling_gbp": 179.4,
+    "verified_cost_gbp": null
+  },
+  "finishes": [
+    {
+      "name": "Chalk",
+      "shell_srgb": "#EAE9E2",
+      "frame_srgb": "#A09E98",
+      "carrier_srgb": "#B7B6B1",
+      "webbing": "orange",
+      "wallpaper": "Reference/Arc-Chalk.avif"
+    },
+    {
+      "name": "Signal",
+      "shell_srgb": "#FF5410",
+      "frame_srgb": "#DC420E",
+      "carrier_srgb": "#F56222",
+      "webbing": "graphite",
+      "wallpaper": "Reference/Arc-Signal.avif"
+    },
+    {
+      "name": "Ink",
+      "shell_srgb": "#323B49",
+      "frame_srgb": "#222831",
+      "carrier_srgb": "#46505C",
+      "webbing": "slate",
+      "wallpaper": "Reference/Arc-Ink.avif"
+    }
+  ],
+  "blend": "Project/CMF-Loop-Editions.blend",
+  "blender_version_checked": "4.3.2",
+  "scenes": [
+    "01   |   Editions",
+    "02   |   Chalk",
+    "03   |   Signal",
+    "04   |   Ink",
+    "05   |   Arc",
+    "06   |   Optics",
+    "07   |   Weave",
+    "08   |   Lower frame",
+    "09   |   Edit Chalk",
+    "10   |   Edit Signal",
+    "11   |   Edit Ink",
+    "12   |   Fit study"
+  ],
+  "fit_csv": "Data/fit.csv",
+  "axes": "Rear view +X right, +Y top, +Z out of rear. Millimetres.",
+  "nominal_box_pairs_checked": 120
+}

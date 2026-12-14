@@ -1,0 +1,71 @@
+CMF PHONE LOOP    /    CHALK + SIGNAL ORANGE
+Independent industrial design study    •    14 December 2026
+
+01    Studio
+Both devices reference one assembly. Render with F12 in Cycles.
+Frame 1 shows the resting band. Frame 41 shows a proposed stretched position.
+The strap has keyed geometry. This is a fit illustration, not a fabric simulation.
+The stills use normal and albedo passes for edge-aware noise reduction.
+The included scene is set to 128 samples and has the detailed woven material.
+The main still uses a finer weave for its longer shooting distance.
+For a new render use a denoiser where supported by your Blender distribution.
+
+02    Edit device
+Use Numpad 7 then Home for the rear. Ctrl + Numpad 7 shows the screen.
+One Blender unit equals 1 mm. X runs across the device, Y runs up it and
+positive Z points out through the rear cover. All original geometry, camera
+components, materials, text and wallpaper remain editable.
+Groups A through E contain the enclosure, display, camera, fasteners and loop.
+
+03    Fit study
+This separate set of bounding volumes describes a subset of the internal layout.
+Use top and side views to inspect separation. Enable overlays to see the body
+outline in wireframe. Actual optics, electrical routing, tolerances, antenna
+clearance, thermal performance, sealing and load capacity require engineering.
+The solid exterior model in scene 02 is for visualization.
+The checks compare volumes within scene 03, independently of the exterior.
+
+Envelope                       155.60 x 72.00 x 8.40 mm, corner R12
+Active display                 152.00 x 68.40 mm, corner R10.2, diagonal 6.56 in
+Display target                 1080 x 2400, 120 Hz OLED
+Straight border                1.80 mm including the outside rail
+Camera centre spacing          19.00 mm
+Camera maximum                 2.22 mm above the back including guard
+Elastic web                    14.36 mm wide, attachment pitch 57.50 mm
+Turn cap                       12.44 mm outer diameter
+Finish                         textured PC shell, satin frame, alloy carrier
+Concept pack                   64 x 94 x 5 mm, 30.08 cm3
+Energy target                  5500 mAh at assumed 3.88 V requires 709 Wh/L
+                               across that volume before packaging losses.
+Upper anchor                   0.30 mm above the nominal battery envelope
+Front vs second rear           2.15 mm vertical clearance in plan view
+
+Optical targets
+The OV64C reference module is 11.80 x 11.30 x 6.65 mm. The main camera
+allocation is 13.4 x 13.4 x 7.65 mm for an OIS design subject to supplier
+confirmation. The optical format is 1/1.7 inch. A 24 mm equivalent f/1.8
+design on a 9.26 mm diagonal implies a roughly 2.85 mm entrance pupil.
+A 13 MP OV13B is proposed in two different configurations. The rear wide
+angle assembly has a 9.2 x 9.2 x 5.5 mm design envelope. The OV13B product
+brief gives an 8.5 x 8.5 x under 5 mm module example. Front allocation
+is 6.4 x 7.2 x 3.98 mm. The stacked elements and surface reflections in
+the render are illustrative. They do not constitute a lens prescription.
+
+Commercial assumptions
+UK 8 GB LPDDR5 + 128 GB UFS 3.1, Dimensity 7500, 45 W wired, NFC, stereo.
+A GBP 299 shelf target with 20% VAT yields GBP 249.17 before distribution.
+A channel share of 10% of ex-VAT sales leaves GBP 224.25 per unit.
+At a target gross margin of 20%, allowable cost is GBP 179.40 per unit.
+That is a design ceiling. No supplier quote or profit forecast is implied.
+Fixed development, marketing and support costs still need to be recovered.
+A 2x crop uses the main sensor. There is no dedicated telephoto camera.
+
+Reference material
+https://checkout-eu.nothing.tech/pages/cmf-phone-2-pro
+https://www.ovt.com/wp-content/uploads/2023/03/OV64C-PB-v1.2-WEB.pdf
+https://www.ovt.com/wp-content/uploads/2022/01/OV13B10-PB-v1.1-WEB.pdf
+https://www.mediatek.com/products/smartphones/mediatek-dimensity-7500
+https://www.ifixit.com/en-eu/Parts/Google_Pixel_8a
+https://store.google.com/magazine/pixel-11-design?hl=en-US
+https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/
+https://www.gov.uk/vat-rates

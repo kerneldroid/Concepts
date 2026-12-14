@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.blend binary
+*.avif binary
+*.jpg binary
+*.csv -text
+*.txt -text
+*.png binary
+*.m4a binary

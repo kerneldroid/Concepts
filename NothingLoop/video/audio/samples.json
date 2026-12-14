@@ -1,0 +1,118 @@
+{
+  "pC2": {
+    "path": "Keys/Upright Nr1/UR1_C2_pp_RR1.wav",
+    "sha256": "965d05d098e65226bfebbfff2951aa649d527c4a90545e6437e8ced9d703de08"
+  },
+  "pG2": {
+    "path": "Keys/Upright Nr1/UR1_G2_pp_RR1.wav",
+    "sha256": "3ac70e5610a9fd33e0b5512fdd29a29e2d4abeecea7edda53644cab5a16a6aa8"
+  },
+  "pC3": {
+    "path": "Keys/Upright Nr1/UR1_C3_pp_RR1.wav",
+    "sha256": "2fbe80d44b96c24980762eb805594cff6b84a5b4ed06ddfed70a8f8c692b856f"
+  },
+  "pG3": {
+    "path": "Keys/Upright Nr1/UR1_G3_pp_RR1.wav",
+    "sha256": "328f35968d8c52f854baae364529e41d4b1eeffc3c42de6fefe506617ddb4e88"
+  },
+  "pC4": {
+    "path": "Keys/Upright Nr1/UR1_C4_pp_RR1.wav",
+    "sha256": "0354bf405b644eb16b0d1223e304de93b4abef4e2191c552665563784d40f1ea"
+  },
+  "pG4": {
+    "path": "Keys/Upright Nr1/UR1_G4_pp_RR1.wav",
+    "sha256": "23c25a7d2757a0aaca9292b6e9a9197223fd34a946dc4fa19883fda1f7bed9a2"
+  },
+  "pC5": {
+    "path": "Keys/Upright Nr1/UR1_C5_pp_RR1.wav",
+    "sha256": "e0d5353f67afe55e4d6d49253651f2a8aa0c456603f538175e103769e1e1e73c"
+  },
+  "pG5": {
+    "path": "Keys/Upright Nr1/UR1_G5_pp_RR1.wav",
+    "sha256": "6006fc831f64d3f459825d58d5a51474ba77d59a009bd8282788abb410f7c174"
+  },
+  "mG2": {
+    "path": "Percussion/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav",
+    "sha256": "3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d"
+  },
+  "mF3": {
+    "path": "Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+    "sha256": "379e749add43b12959fae06cc272f1871899cc05460faf41ead77b93e5d01843"
+  },
+  "mC4": {
+    "path": "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+    "sha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8"
+  },
+  "mG4": {
+    "path": "Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+    "sha256": "36f39f9f24789001add2b4c440defb7641178b0e8449c5cb7f1960bccaf0aaaf"
+  },
+  "hA2": {
+    "path": "Strings/Harp/KSHarp_A2_mf.wav",
+    "sha256": "1df9f4d138ca3931fcb458bcdf01304cadf2e5f4eef67bbc17b0e42c0e60fce6"
+  },
+  "hE3": {
+    "path": "Strings/Harp/KSHarp_E3_mf.wav",
+    "sha256": "aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5"
+  },
+  "hD4": {
+    "path": "Strings/Harp/KSHarp_D4_mf.wav",
+    "sha256": "ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7"
+  },
+  "hC5": {
+    "path": "Strings/Harp/KSHarp_C5_mf.wav",
+    "sha256": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517"
+  },
+  "bA2": {
+    "path": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+    "sha256": "3ef328e9c07e58797bb65831edef89b1fc946013a736826b6e380776c91b1f83"
+  },
+  "bG1": {
+    "path": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav",
+    "sha256": "4bfeddd80e7dd07d71f627d16b7458231c6b14118b8b8b3fe039ba8b73d88236"
+  },
+  "bC1": {
+    "path": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav",
+    "sha256": "9032689650e38cb7a967616d15f3434bd52865637200e785bf89c3a1a88b29ce"
+  },
+  "bE1": {
+    "path": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav",
+    "sha256": "9fed783345f57619ccc7ac1eff282c4e5ec6ff30b7b935ee96da204efb6b6c59"
+  },
+  "bD2": {
+    "path": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav",
+    "sha256": "434925e6b7d154cfa7c17e89ccc8e4a126e01a970cabee22fe09a9fb0e462bb6"
+  },
+  "wood": {
+    "path": "VSCO 1 Percussion/varWood/wood_click_pp_2.wav",
+    "sha256": "94db112d562381852c6f7356a85090db25980ec6c9f1dbda0615bafac0fad7db"
+  },
+  "sha": {
+    "path": "VSCO 1 Percussion/varWood/Camo's Shaker/shake2.wav",
+    "sha256": "cf6d10905a343c3c5229e0f82a8a3312af7636bb271b792d5ae272b248719af4"
+  },
+  "tap": {
+    "path": "VSCO 1 Percussion/drums/other/ethnic/congo/muted/ethnicLow_hit_pp_1.wav",
+    "sha256": "78007b6514d29a2514afadadc48d3b25addf8ca2aef928c5144420129e8165e9"
+  },
+  "hand": {
+    "path": "VSCO 1 Percussion/drums/other/ethnic/giant/hand/EthnicLargeHand_hit_mp_3.wav",
+    "sha256": "fc3ad8703f92b3294fec0b21a8e19f24cba6cc57a7b7dc47328f3124edc508f4"
+  },
+  "bass": {
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_muted_ppp_1.wav",
+    "sha256": "5cee874a66f8795d1d5396ccde223b0791734337f72c0fd182035f1b19d15de7"
+  },
+  "sn": {
+    "path": "VSCO 1 Percussion/drums/snare/drum2/snare2_nosnare_p_2.wav",
+    "sha256": "4746e3560cb4cfe6ffbfea35dc3e09fa268937ccce4a25c2c81c512b6426c35b"
+  },
+  "slit": {
+    "path": "VSCO 1 Percussion/varWood/log_drum/slitdrum1_ppp_3.wav",
+    "sha256": "be1634cd39ffedb78a1b8c65734c6ff8f86cb0c4168696f4ac0133e35bc21583"
+  },
+  "sl": {
+    "path": "VSCO 1 Percussion/varWood/log_drum/slitdrum0_ppp_4.wav",
+    "sha256": "71e9db40ba62123cc3b85cae6edd25e56852b9e99048e69fffac7ec65c2e6e4a"
+  }
+}

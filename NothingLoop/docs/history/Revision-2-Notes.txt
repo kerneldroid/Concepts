@@ -1,0 +1,74 @@
+CMF PHONE LOOP     /    EDITIONS     /    02
+Independent concept. December 2026.
+
+Chalk     Warm white PC, orange elastic web, natural metal fittings.
+Signal    CMF orange shell and camera plate, dark band, silver lock.
+Ink       Midnight blue shell, slate band, orange bar tack and capture key.
+
+In Blender 4.3 or later, choose a scene using the top bar.
+01        All three finishes, rear view
+02–04     Individual product portraits, front and rear
+05        All three wallpapers
+06–08     Optics, tensioned band and lower frame
+09–11     Editable device for each finish, with linked geometry
+12        Sixteen clearance volumes and a reference body outline
+
+Press F12 in scenes 01–08. The embedded materials are designed for Cycles.
+Choose a supported denoiser to suit your system. The supplied PNGs use
+normal and albedo passes and an edge-aware resolve. The stills keep the
+three finishes in the same lighting setup. Display art is packed at
+1620 x 3600 and is included as individual PNGs in the gallery archive.
+
+In scenes 09–11, use Home, then Numpad 7 for a rear view. Ctrl + Numpad 7
+shows the front. Toggle overlays with Shift + Alt + Z if needed.
+The three variants use the same mesh data and individual material slots.
+Frame 1 shows the stowed strap. Frame 41 shows a proposed stretched pose.
+The deformation is a design study. Textile tension has not been measured.
+The machined cut-outs, grille liners, slot contacts, fasteners and
+decorative surfaces illustrate industrial design. Electrical pin routing
+and production tolerances are outside this model.
+
+Envelope                       155.60 x 72.00 x 8.40 mm, corner R12
+Active display                 152.00 x 68.40 mm, corner R10.2, diagonal 6.56 in
+Display target                 1080 x 2400, 120 Hz OLED
+Straight border                1.80 mm including the outside rail
+Camera centre spacing          19.00 mm
+Camera maximum                 2.22 mm above the back including guard
+Elastic web                    14.36 mm wide, attachment pitch 57.50 mm
+Turn cap                       12.44 mm outer diameter
+Finish                         textured PC shell, satin frame, alloy carrier
+Concept pack                   64 x 94 x 5 mm, 30.08 cm3
+Energy target                  5500 mAh at assumed 3.88 V requires 709 Wh/L
+                               across that volume before packaging losses.
+Upper anchor                   0.30 mm above the nominal battery envelope
+Front vs second rear           2.15 mm vertical clearance in plan view
+
+Optical targets
+The OV64C reference module is 11.80 x 11.30 x 6.65 mm. The main camera
+allocation is 13.4 x 13.4 x 7.65 mm for an OIS design subject to supplier
+confirmation. The optical format is 1/1.7 inch. A 24 mm equivalent f/1.8
+design on a 9.26 mm diagonal implies a roughly 2.85 mm entrance pupil.
+A 13 MP OV13B is proposed in two different configurations. The rear wide
+angle assembly has a 9.2 x 9.2 x 5.5 mm design envelope. The OV13B product
+brief gives an 8.5 x 8.5 x under 5 mm module example. Front allocation
+is 6.4 x 7.2 x 3.98 mm. The stacked elements and surface reflections in
+the render are illustrative. They do not constitute a lens prescription.
+
+Commercial assumptions
+UK 8 GB LPDDR5 + 128 GB UFS 3.1, Dimensity 7500, 45 W wired, NFC, stereo.
+A GBP 299 shelf target with 20% VAT yields GBP 249.17 before distribution.
+A channel share of 10% of ex-VAT sales leaves GBP 224.25 per unit.
+At a target gross margin of 20%, allowable cost is GBP 179.40 per unit.
+That is a design ceiling. No supplier quote or profit forecast is implied.
+Fixed development, marketing and support costs still need to be recovered.
+A 2x crop uses the main sensor. There is no dedicated telephoto camera.
+
+Reference material
+https://checkout-eu.nothing.tech/pages/cmf-phone-2-pro
+https://www.ovt.com/wp-content/uploads/2023/03/OV64C-PB-v1.2-WEB.pdf
+https://www.ovt.com/wp-content/uploads/2022/01/OV13B10-PB-v1.1-WEB.pdf
+https://www.mediatek.com/products/smartphones/mediatek-dimensity-7500
+https://www.ifixit.com/en-eu/Parts/Google_Pixel_8a
+https://store.google.com/magazine/pixel-11-design?hl=en-US
+https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/
+https://www.gov.uk/vat-rates

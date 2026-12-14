@@ -1,0 +1,3 @@
+set -eo pipefail
+read w h < <(magick identify -format '%w %h\n' "$1.png")
+magick "$1.png" "${1}Albedo0001.png" "${1}Normal0001.png" -alpha off -depth 8 rgb:- | ./resolve "$w" "$h" | magick -size "${w}x${h}" -depth 8 rgb:- -colorspace sRGB "$2.png"

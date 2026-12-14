@@ -1,0 +1,15 @@
+# Blender backups and local renders
+*.blend[0-9]*
+*.blend@
+/Project/output/
+*.exr
+*.tmp
+
+# Local archives and system files
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
+/video/build/
+/video/fonts/
+/video/.venv/
