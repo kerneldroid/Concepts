@@ -1,0 +1,4 @@
+*.blend binary
+*.avif binary
+*.py text eol=lf
+*.csv text eol=lf

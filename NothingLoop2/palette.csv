@@ -1,0 +1,22 @@
+edition,material,sRGB,OKLCH_L,OKLCH_C,OKLCH_h_deg
+Sulfur,Shell,#DCE6A5,0.9018,0.085,115.2
+Sulfur,Perimeter,#929C70,0.6732,0.0627,118.5
+Sulfur,Alloy,#46513A,0.4183,0.0394,128.8
+Sulfur,Web low,#485130,0.4178,0.0525,121.1
+Sulfur,Web high,#BAC889,0.8067,0.0851,118.5
+Sulfur,Thread mark,#EDFF48,0.9561,0.1953,115.1
+Sulfur,Heel,#E2FD43,0.9434,0.1994,117.7
+Sienna,Shell,#C26A51,0.6194,0.1185,36.7
+Sienna,Perimeter,#984C3B,0.5069,0.1059,33.8
+Sienna,Alloy,#71362F,0.4087,0.0849,28.3
+Sienna,Web low,#812820,0.4122,0.1241,28.7
+Sienna,Web high,#F78960,0.7419,0.1453,40.9
+Sienna,Thread mark,#FFDB8E,0.9051,0.1036,85.4
+Sienna,Heel,#FFB461,0.8253,0.1322,66.9
+Iolite,Shell,#483650,0.3635,0.0495,315.2
+Iolite,Perimeter,#34293C,0.3016,0.0367,310.5
+Iolite,Alloy,#85708E,0.5755,0.0515,315.7
+Iolite,Web low,#211830,0.2327,0.0464,300.1
+Iolite,Web high,#916998,0.5784,0.0843,321.4
+Iolite,Thread mark,#81F3D8,0.8892,0.1121,176.3
+Iolite,Heel,#80ECD7,0.8725,0.1051,179.6

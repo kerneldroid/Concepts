@@ -1,0 +1,10 @@
+*.blend[0-9]*
+__pycache__/
+.venv/
+video/frames/
+video/checks/
+video/layout/
+video/fonts/
+video/sfx/
+video/*.wav
+video/*.mp4
